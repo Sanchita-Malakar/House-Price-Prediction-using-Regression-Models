@@ -1,0 +1,169 @@
+{
+  "best_model": "Ridge",
+  "results": {
+    "Ridge": {
+      "MAE": 23949.08,
+      "RMSE": 30482.69,
+      "R2": 0.8882,
+      "MAPE": 7.21,
+      "CV_R2_mean": 0.8841,
+      "CV_R2_std": 0.0089
+    },
+    "Random Forest": {
+      "MAE": 30000.86,
+      "RMSE": 37534.48,
+      "R2": 0.8305,
+      "MAPE": 9.17,
+      "CV_R2_mean": 0.8013,
+      "CV_R2_std": 0.0082
+    },
+    "XGBoost": {
+      "MAE": 26042.94,
+      "RMSE": 32832.79,
+      "R2": 0.8703,
+      "MAPE": 7.83,
+      "CV_R2_mean": 0.8444,
+      "CV_R2_std": 0.0091
+    },
+    "LightGBM": {
+      "MAE": 25894.37,
+      "RMSE": 32672.66,
+      "R2": 0.8716,
+      "MAPE": 7.73,
+      "CV_R2_mean": 0.8535,
+      "CV_R2_std": 0.005
+    }
+  },
+  "feature_names": [
+    "LotArea",
+    "OverallQual",
+    "OverallCond",
+    "YearBuilt",
+    "YearRemodAdd",
+    "TotalBsmtSF",
+    "FirstFlrSF",
+    "SecondFlrSF",
+    "GrLivArea",
+    "FullBath",
+    "HalfBath",
+    "TotRmsAbvGrd",
+    "Fireplaces",
+    "GarageCars",
+    "GarageArea",
+    "Age",
+    "RemodAge",
+    "BathsTotal",
+    "RoomsPerArea",
+    "GarageQualScore",
+    "MSZoning_FV",
+    "MSZoning_RH",
+    "MSZoning_RL",
+    "MSZoning_RM",
+    "Neighborhood_CollgCr",
+    "Neighborhood_Edwards",
+    "Neighborhood_Gilbert",
+    "Neighborhood_NAmes",
+    "Neighborhood_NWAmes",
+    "Neighborhood_NridgHt",
+    "Neighborhood_OldTown",
+    "Neighborhood_Sawyer",
+    "Neighborhood_SawyerW",
+    "Neighborhood_Somerst",
+    "BldgType_1Fam",
+    "BldgType_2fmCon",
+    "BldgType_Duplex",
+    "BldgType_TwnhsE",
+    "HouseStyle_1.5Fin",
+    "HouseStyle_1Story",
+    "HouseStyle_2Story",
+    "HouseStyle_SLvl",
+    "Exterior1st_HdBoard",
+    "Exterior1st_MetalSd",
+    "Exterior1st_Plywood",
+    "Exterior1st_VinylSd",
+    "Exterior1st_Wd Sdng",
+    "KitchenQual_Ex",
+    "KitchenQual_Fa",
+    "KitchenQual_Gd",
+    "KitchenQual_TA",
+    "ExterQual_Ex",
+    "ExterQual_Fa",
+    "ExterQual_Gd",
+    "ExterQual_TA",
+    "Foundation_BrkTil",
+    "Foundation_CBlock",
+    "Foundation_PConc",
+    "Foundation_Slab",
+    "CentralAir_N",
+    "CentralAir_Y",
+    "PavedDrive_N",
+    "PavedDrive_P",
+    "PavedDrive_Y",
+    "HeatingQC_Ex",
+    "HeatingQC_Fa",
+    "HeatingQC_Gd",
+    "HeatingQC_TA"
+  ],
+  "shap_summary": [
+    {
+      "feature": "GrLivArea",
+      "importance": 0.0895
+    },
+    {
+      "feature": "Neighborhood_NWAmes",
+      "importance": 0.0499
+    },
+    {
+      "feature": "OverallQual",
+      "importance": 0.0496
+    },
+    {
+      "feature": "Neighborhood_Somerst",
+      "importance": 0.0455
+    },
+    {
+      "feature": "FirstFlrSF",
+      "importance": 0.0284
+    },
+    {
+      "feature": "TotalBsmtSF",
+      "importance": 0.0246
+    },
+    {
+      "feature": "YearBuilt",
+      "importance": 0.0228
+    },
+    {
+      "feature": "Neighborhood_Sawyer",
+      "importance": 0.0208
+    },
+    {
+      "feature": "YearRemodAdd",
+      "importance": 0.0202
+    },
+    {
+      "feature": "LotArea",
+      "importance": 0.0194
+    },
+    {
+      "feature": "Neighborhood_CollgCr",
+      "importance": 0.0194
+    },
+    {
+      "feature": "Neighborhood_NridgHt",
+      "importance": 0.0192
+    },
+    {
+      "feature": "SecondFlrSF",
+      "importance": 0.0189
+    },
+    {
+      "feature": "RoomsPerArea",
+      "importance": 0.0125
+    },
+    {
+      "feature": "Neighborhood_OldTown",
+      "importance": 0.01
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Virtual Environment
+house_price_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (optional)
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
